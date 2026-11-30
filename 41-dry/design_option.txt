@@ -1,0 +1,3 @@
+A different option would've been to make a "BaseBankAccount" abstract class,
+then creating "SimpleBankAccount" and "StrictBankAccount" so that they extend the 
+base bank account, only overriding the few necessary methods.
