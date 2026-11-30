@@ -1,0 +1,5 @@
+bin/
+*.class
+gradlew
+gradlew.bat
+.gradle/
